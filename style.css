@@ -1,0 +1,93 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.5),
+rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+margin-top:180px;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:#bfba1c;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.places{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:60px;
+background:#f5f5f5;
+}
+
+.card{
+width:250px;
+padding:20px;
+background:rgb(178, 150, 86);
+border-radius:10px;
+box-shadow:0 0 10px rgb(181, 180, 186);
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.contact{
+text-align:center;
+padding:50px;
+}
+
+.contact input{
+display:block;
+width:300px;
+margin:10px auto;
+padding:10px;
+}
